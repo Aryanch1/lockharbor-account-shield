@@ -58,3 +58,5 @@ python3 -m unittest discover -s tests -v
 The suite runs offline on invented accounts, mail and files.
 
 MIT licensed. Copyright (c) 2026 Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
